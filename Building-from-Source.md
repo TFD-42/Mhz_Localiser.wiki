@@ -21,8 +21,14 @@ Copy `dist/rf_logger.fap` to your SD card under `/ext/apps/Sub-GHz/`. The manife
 ## Android APK
 
 The repo ships only `android/www/` and `android/plugin/`; the Capacitor project shell is
-regenerated (it is intentionally **not** committed). Requirements: Node 18+, JDK 17+,
-Android SDK (platform + build-tools), Gradle (bundled with Android Studio).
+regenerated (it is intentionally **not** committed). Requirements: Node 18+, **JDK 17 or 21**
+(JDK 26+ is not yet supported by the Android Gradle plugin), Android SDK (platform 34 +
+build-tools 34), Gradle (bundled or installed separately).
+
+> **macOS tip:** if you only have JDK 26 installed, `brew install openjdk@21` and prefix the
+> Gradle command with `JAVA_HOME=/opt/homebrew/opt/openjdk@21`. No Android Studio needed —
+> install the SDK with the `android` CLI: `android sdk install --sdk ~/android-sdk "platforms;android-34" "build-tools;34.0.0" "platform-tools"`,
+> then set `sdk.dir=~/android-sdk` in `android/local.properties`.
 
 Outline (see SETUP.md for the exact commands):
 

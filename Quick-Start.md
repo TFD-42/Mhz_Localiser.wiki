@@ -14,6 +14,10 @@ On the Flipper: **Apps → Sub-GHz → RF Logger**. It opens directly on the man
 frequency editor (default **433.92 MHz**).
 
 - **↑ / ↓** change the active digit · **← / →** move the cursor · **OK** starts scanning · **Back** exits.
+- **→ on the last digit** opens the **Frequency DB list** (35 pre-loaded entries + CH section).
+  - Select an entry → loaded into the manual screen.
+  - Select **▶ START ROLL SCAN** at the top → sweeps 300–928 MHz automatically.
+  - See [Rolling Scan](Rolling-Scan) for the full workflow.
 - Range is clamped to **300–928 MHz** (CC1101 limit).
 - While running: **OK** toggles SD logging, **Back** returns to the editor.
 - The bottom status line shows the Bluetooth link: `BT:off` / `BT:adv` / `BT:ok`.
